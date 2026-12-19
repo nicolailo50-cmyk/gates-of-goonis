@@ -3,6 +3,6 @@ montage.png
 orbcheck.png
 sim.py
 slice.py
-server.js
+server.cjs
 .claude/
 .DS_Store

@@ -1,0 +1,11 @@
+{
+  "name": "gates-of-goonis-1000",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "sim": "node sim/simulate.js",
+    "tune": "node sim/tune.js",
+    "serve": "python3 -m http.server 8731"
+  }
+}
